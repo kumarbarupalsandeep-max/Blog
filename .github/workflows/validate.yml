@@ -1,0 +1,30 @@
+name: Validate blog files
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check JavaScript syntax
+        run: |
+          node --check script.js
+          node --check story.js
+          node --check admin.js
+      - name: Verify required pages and assets
+        run: |
+          test -f index.html
+          test -f story.html
+          test -f admin.html
+          test -f styles.css
+          grep -q 'script.js' index.html
+          grep -q 'story.js' story.html
+          grep -q 'admin.js' admin.html
