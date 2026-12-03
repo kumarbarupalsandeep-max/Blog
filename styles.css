@@ -46,3 +46,136 @@
 .income-option-icon.icon-svg svg{width:30px;height:30px}
 .story-image .symbol.icon-svg{display:grid;place-items:center}
 .story-image .symbol.icon-svg svg{width:46px;height:46px;stroke-width:1.45}
+
+/* -------------------------------------------------------
+   Kheti Diary — visual design refresh
+   Keeps existing content and interactions intact.
+-------------------------------------------------------- */
+:root{--ink:#1c2b20;--muted:#657267;--paper:#f7f8f3;--green:#244f35;--line:#e0e7dd;--accent:#e9f0e5;--gold:#d8ad5b;--surface:#fff;--shadow-soft:0 18px 48px rgba(31,57,37,.08)}
+body{background:linear-gradient(180deg,#fbfcf8 0%,#f6f8f2 100%);color:var(--ink)}
+.site-header{height:76px;background:rgba(251,252,248,.9);border-bottom:1px solid rgba(213,224,211,.8);box-shadow:0 5px 22px rgba(36,67,44,.035)}
+.brand{font-size:21px;letter-spacing:-.045em}
+.brand-mark{border-radius:13px;box-shadow:0 5px 14px rgba(36,79,53,.18)}
+.site-header nav{gap:27px;font-size:12px;font-weight:600}
+.site-header nav a{position:relative;padding:8px 0}
+.site-header nav a:after{content:"";position:absolute;left:0;right:100%;bottom:1px;height:2px;background:var(--gold);transition:right .2s}
+.site-header nav a:hover:after{right:0}
+.header-cta{background:#fff;border-color:#d6e0d3;box-shadow:0 4px 12px rgba(36,67,44,.04)}
+.hero{min-height:625px;padding-top:104px;padding-bottom:90px;background:radial-gradient(ellipse at 82% 35%,#e8f0e3 0,rgba(232,240,227,.45) 25%,transparent 54%),linear-gradient(115deg,#fbfcf8 0%,#f5f8f0 100%)}
+.hero:before{content:"";position:absolute;inset:0 auto 0 0;width:7px;background:linear-gradient(var(--gold),#9dbb91);opacity:.75}
+.hero .eyebrow{display:inline-flex;align-items:center;gap:9px;padding:9px 14px;border:1px solid #dce7d7;background:#ffffffb8;border-radius:30px;letter-spacing:.11em;box-shadow:0 5px 18px rgba(35,65,42,.04)}
+.hero .eyebrow:before{content:"";width:7px;height:7px;border-radius:50%;background:#6d9866;box-shadow:0 0 0 4px #6d98661a}
+.hero h1{font-size:clamp(58px,7vw,94px);line-height:1.02;max-width:650px;letter-spacing:-.055em}
+.hero-copy{font-size:16px;line-height:1.9;max-width:460px;color:#5d6b60;margin:26px 0 30px}
+.hero-actions{display:flex;align-items:center;gap:13px;flex-wrap:wrap;position:relative;z-index:2}
+.hero-primary,.hero-secondary{display:inline-flex;align-items:center;justify-content:center;gap:22px;min-height:49px;padding:0 21px;border-radius:30px;font-size:12px;font-weight:700;transition:transform .2s,box-shadow .2s,background .2s}
+.hero-primary{background:var(--green);color:#fff;box-shadow:0 10px 22px rgba(36,79,53,.18)}
+.hero-primary:hover{transform:translateY(-2px);background:#1d422d;box-shadow:0 14px 28px rgba(36,79,53,.23)}
+.hero-secondary{border:1px solid #d2dfcf;background:#ffffffa8;color:var(--green)}
+.hero-secondary:hover{background:#edf3e9;transform:translateY(-2px)}
+.hero-art{width:39%;max-width:500px;height:390px;right:max(5%,calc((100% - 1240px)/2));top:125px;border-radius:46% 46% 22px 22px;background:linear-gradient(155deg,#eaf1e4 0%,#d8e7d4 54%,#c7d9c5 100%);box-shadow:0 28px 70px rgba(37,78,50,.13);border:1px solid #d8e5d3}
+.hero-art:after{content:"";position:absolute;inset:0;background:linear-gradient(125deg,rgba(255,255,255,.26),transparent 48%);pointer-events:none}
+.sun{width:112px;height:112px;top:58px;background:#e4bb6e;box-shadow:0 0 0 17px rgba(228,187,110,.16),0 0 55px rgba(228,187,110,.2)}
+.hill-back{background:#a9c1a2}
+.hill-front{background:linear-gradient(145deg,#507c55,#315e40)}
+.art-note{top:24px;left:25px;font-size:8px;font-weight:700;letter-spacing:.18em;color:#637966}
+.art-chip{position:absolute;z-index:2;display:inline-flex;align-items:center;padding:11px 15px;border:1px solid rgba(255,255,255,.75);border-radius:30px;background:rgba(255,255,255,.88);box-shadow:0 9px 24px rgba(33,62,39,.12);font-size:10px;font-weight:700;color:#3d5d43;backdrop-filter:blur(10px)}
+.art-chip-top{top:105px;left:20px}.art-chip-bottom{right:18px;bottom:24px}.art-chip-bottom b{color:#d0a24b;padding:0 5px}
+.section-wrap{padding-top:88px;padding-bottom:88px}
+.section-heading h2,.newsletter h2{letter-spacing:-.04em}
+.story-count{padding:8px 12px;border:1px solid var(--line);border-radius:30px;background:#fff;font-weight:700}
+.topic-explorer{padding-top:76px;padding-bottom:90px}
+.topic-card{border-radius:18px;padding:25px 23px 22px;min-height:258px;box-shadow:0 5px 18px rgba(35,65,42,.025)}
+.topic-card:hover{transform:translateY(-7px);box-shadow:var(--shadow-soft);border-color:#c6d7c2}
+.topic-icon{border-radius:16px;width:52px;height:52px;box-shadow:inset 0 0 0 1px rgba(49,91,57,.035)}
+.topic-card strong{font-size:21px}
+.basics-band{background:linear-gradient(120deg,#edf3e9 0%,#e7efe3 100%);position:relative;overflow:hidden}
+.basics-band:after{content:"";position:absolute;width:380px;height:380px;border:1px solid rgba(67,111,72,.09);border-radius:50%;right:-140px;top:-190px;box-shadow:0 0 0 32px rgba(67,111,72,.025),0 0 0 64px rgba(67,111,72,.02);pointer-events:none}
+.basics-inner{position:relative;z-index:1}
+.basic-item{padding:23px 0}
+.basic-item>span{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#fff;color:#6e8d6d;font-size:14px}
+.side-income{padding-top:92px;padding-bottom:92px}
+.income-feature{border-radius:24px;box-shadow:0 22px 55px rgba(32,66,39,.11);overflow:hidden}
+.income-feature-copy{padding:50px 48px}
+.income-feature-copy h2{letter-spacing:-.045em}
+.income-feature-art{border-radius:0;background:radial-gradient(circle at 55% 45%,#e7f0df,#c8ddc6 75%);position:relative}
+.income-feature-art:after{content:"";position:absolute;inset:18px;border:1px solid rgba(48,91,56,.12);border-radius:20px;pointer-events:none}
+.income-feature-art [data-icon]{width:60px;height:60px;border-radius:19px}
+.income-mini-grid a{border-radius:16px;padding:21px;border-color:#e1e8de;box-shadow:0 5px 18px rgba(35,65,42,.025)}
+.income-mini-grid a:hover{box-shadow:0 12px 26px rgba(35,65,42,.08);transform:translateY(-4px)}
+.latest{padding-top:82px;padding-bottom:92px}
+.filters{gap:8px;margin:26px 0 27px}
+.filter{padding:10px 17px;border-radius:30px;background:#fff}
+.story-search{border-radius:15px;min-height:49px;padding:14px 18px;box-shadow:0 5px 16px rgba(35,65,42,.035)}
+.story-card{border-radius:17px;padding:11px 11px 23px;box-shadow:0 5px 18px rgba(35,65,42,.035)}
+.story-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-soft)}
+.story-image{height:225px;border-radius:11px;background:linear-gradient(145deg,#edf3e9,#d9e7d5)}
+.story-image:before{width:205px;height:205px;top:42px;background:rgba(173,198,164,.7)}
+.story-image:after{width:260px;height:115px;bottom:-48px;background:#6d946d}
+.story-image .symbol.icon-svg svg{width:52px;height:52px;color:#fff;filter:drop-shadow(0 3px 8px rgba(22,55,29,.2))}
+.story-meta{font-size:9px;letter-spacing:.13em}
+.story-card h3{font-size:24px;letter-spacing:-.025em}
+.story-card p{font-size:13px;line-height:1.8}
+.read-more{padding-bottom:7px}
+.newsletter{background:linear-gradient(120deg,#244f35,#1d422d);color:#fff;padding-top:70px;padding-bottom:70px;position:relative;overflow:hidden}
+.newsletter:after{content:"";position:absolute;width:420px;height:420px;border:1px solid rgba(255,255,255,.1);border-radius:50%;right:-120px;top:-240px;box-shadow:0 0 0 35px rgba(255,255,255,.025),0 0 0 70px rgba(255,255,255,.02)}
+.newsletter>div,.newsletter form{position:relative;z-index:1}
+.newsletter .eyebrow{color:#d7e7cf}
+.newsletter h2{color:#fff}
+.newsletter p:not(.eyebrow){color:#d2dfd2}
+#email{background:rgba(255,255,255,.96);border-color:rgba(255,255,255,.4);min-height:50px}
+#subscribe-form button{background:#e2bb70;color:#243b29;min-height:50px;padding:0 26px}
+#subscribe-form button:hover{background:#efcb86}
+.about{padding-top:66px;padding-bottom:66px}
+.about>p:last-child{font-size:27px;line-height:1.48}
+footer{background:#f2f5ee;border-top-color:#e0e7dc}
+.income-hero{padding-top:94px;padding-bottom:78px;background:radial-gradient(ellipse at 82% 18%,#e4eee0,transparent 48%),linear-gradient(110deg,#fbfcf8,#f4f8f1)}
+.income-hero h1{letter-spacing:-.055em}
+.income-disclaimer{border-radius:14px;box-shadow:0 7px 20px rgba(100,78,36,.05)}
+.income-option{border-radius:18px;box-shadow:0 5px 18px rgba(35,65,42,.025);padding:27px 25px}
+.income-option:hover{transform:translateY(-6px);box-shadow:var(--shadow-soft);border-color:#c6d7c2}
+.income-option-icon{border-radius:17px}
+.income-planning{background:linear-gradient(120deg,#edf3e9,#e6eee2)}
+.income-support{padding-top:82px;padding-bottom:82px}
+.article-page{padding-top:70px;padding-bottom:90px}
+.article-page article{background:#fff;border:1px solid #e5ebe2;border-radius:22px;padding:clamp(25px,5vw,54px);box-shadow:var(--shadow-soft)}
+.article-page h1{letter-spacing:-.055em}
+.article-lede{border-left:3px solid var(--gold);color:#59675c}
+.article-body{color:#48564b}
+.studio{padding-top:70px;padding-bottom:90px}
+.studio form,.studio #entries{background:#fff;border:1px solid #e4ebe1;border-radius:18px;padding:24px;box-shadow:0 7px 22px rgba(35,65,42,.04)}
+.studio button{border-radius:30px;transition:transform .18s,background .18s}
+.studio button:hover{transform:translateY(-1px);background:#1d422d}
+@media(max-width:900px){
+ .hero{min-height:760px;padding-top:75px}
+ .hero-art{top:auto;bottom:42px;left:5%;right:auto;width:90%;max-width:none;height:300px}
+ .income-feature-copy{padding:35px}
+}
+@media(max-width:560px){
+ .site-header{height:auto;min-height:68px;padding:10px 5%;display:flex;flex-wrap:wrap;row-gap:8px}
+ .site-header nav{display:flex;order:3;flex:1 0 100%;overflow-x:auto;gap:22px;padding:2px 0 8px;white-space:nowrap;scrollbar-width:none}
+ .site-header nav::-webkit-scrollbar{display:none}
+ .brand{font-size:19px}
+ .header-cta{font-size:10px}
+ .hero{padding:48px 5% 0;min-height:700px}
+ .hero h1{font-size:clamp(50px,14vw,68px)}
+ .hero-copy{font-size:14px;margin:20px 0 23px}
+ .hero-actions{gap:9px}
+ .hero-primary,.hero-secondary{min-height:45px;padding:0 15px;font-size:11px}
+ .hero-art{height:250px;bottom:30px}
+ .art-chip{font-size:9px;padding:9px 11px}
+ .art-chip-top{top:85px;left:12px}
+ .art-chip-bottom{right:10px;bottom:16px}
+ .section-wrap{padding-top:58px;padding-bottom:58px}
+ .topic-card{min-height:225px}
+ .income-feature-copy{padding:25px}
+ .income-feature-art{min-height:185px}
+ .story-card h3{font-size:22px}
+ .newsletter{padding-top:52px;padding-bottom:52px}
+ .newsletter h2{font-size:34px}
+ .about>p:last-child{font-size:22px}
+ .income-hero{padding-top:62px;padding-bottom:54px}
+ .income-support{padding-top:58px;padding-bottom:58px}
+ .article-page{padding-top:48px}
+ .article-page article{padding:25px 20px;border-radius:17px}
+}
